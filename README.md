@@ -124,7 +124,7 @@ App runs at: [http://localhost:3000](http://localhost:3000)
 Create `.env` file in the project root:
 
 ```env
-REACT_APP_API_URL=https://crudcrud.com/api/<your-key>/books
+REACT_APP_API_URL=https://crudcrud.com/api/"https://crudcrud.com/api/51af6de0d28e4b669c9b2d536c81f015/books
 ```
 
 Notes:
@@ -230,8 +230,8 @@ npx serve -s build -l 5000
 
 ## 👤 Author
 
-* Author: *Your Name*
-* Email: [your.email@example.com](mailto:your.email@example.com)
+* Author: *Sai krishna*
+* Email: [saikrishnamr7@gmail.com](mailto:saikrishnamr7@gmail.com)
 
 
 ```
