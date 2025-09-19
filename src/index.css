@@ -1,0 +1,12 @@
+/* src/index.css - global styles */
+
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background-color: #f6f6f6;
+  color: #222;
+}
+
+a { text-decoration: none; color: inherit; }
+.ant-layout { background: transparent; }
+

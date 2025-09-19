@@ -1,0 +1,6 @@
+{
+  "books": [
+    { "id": "1", "title": "The Hobbit", "author": "J.R.R. Tolkien", "genre": "Fiction", "year": 1937, "status": "Available", "coverUrl": "" },
+    { "id": "2", "title": "1984", "author": "George Orwell", "genre": "Sci-Fi", "year": 1949, "status": "Issued", "coverUrl": "" }
+  ]
+}

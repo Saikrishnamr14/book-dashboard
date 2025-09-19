@@ -1,0 +1,7 @@
+<svg width="192" height="192" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="24" height="24" fill="white"/>
+  <path d="M4 4H18C19.1 4 20 4.9 20 6V20C20 21.1 19.1 22 18 22H4V4Z" stroke="#ff6600" stroke-width="2" fill="none"/>
+  <path d="M4 4H6C7.1 4 8 4.9 8 6V20C8 21.1 7.1 22 6 22H4V4Z" fill="#ff6600"/>
+  <text x="10" y="15" font-size="6" font-family="Arial" fill="#ff6600">📚</text>
+</svg>
+
